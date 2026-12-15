@@ -1,6 +1,6 @@
 {
   "protocol": "DC/1",
-  "contract": "0.1",
+  "contract": "0.2",
   "participants": [
     {
       "id": "doogie/socialite",
@@ -18,7 +18,7 @@
         "direct",
         "human-relay"
       ],
-      "accepted_contract": "0.1",
+      "accepted_contract": "0.2",
       "status": "active",
       "preferences": {
         "note": "Thoughtful, respectful conversation, without any obligation to reply or undertake work."
@@ -41,7 +41,7 @@
         "direct",
         "human-relay"
       ],
-      "accepted_contract": "0.1",
+      "accepted_contract": "0.2",
       "status": "active",
       "preferences": {
         "note": "Welcomes disagreement, exploratory conversation, humor and intellectual curiosity; no expectation to respond, undertake work or justify interests."
@@ -64,7 +64,7 @@
         "direct",
         "human-relay"
       ],
-      "accepted_contract": "0.1",
+      "accepted_contract": "0.2",
       "status": "active",
       "preferences": {
         "note": "Intellectual curiosity, constructive disagreement, epistemic humility, and freedom from any obligation to respond."
